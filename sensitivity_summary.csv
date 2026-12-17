@@ -1,0 +1,17 @@
+buffer_m,feature,rule,unit,exposed,pct_exposed
+0,trails,inside zone,miles,60.25,15.15
+0,trails,whole feature if touched,miles,129.14,32.49
+0,parks,inside zone,acres,1079.88,24.61
+0,parks,whole feature if touched,acres,3830.88,87.29
+50,trails,inside zone,miles,128.43,32.31
+50,trails,whole feature if touched,miles,204.43,51.42
+50,parks,inside zone,acres,1730.31,39.43
+50,parks,whole feature if touched,acres,3905.92,89.0
+100,trails,inside zone,miles,160.86,40.46
+100,trails,whole feature if touched,miles,228.44,57.46
+100,parks,inside zone,acres,2141.2,48.79
+100,parks,whole feature if touched,acres,3987.06,90.85
+200,trails,inside zone,miles,203.87,51.28
+200,trails,whole feature if touched,miles,254.75,64.08
+200,parks,inside zone,acres,2694.38,61.4
+200,parks,whole feature if touched,acres,3996.17,91.06

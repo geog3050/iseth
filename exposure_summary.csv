@@ -1,0 +1,5 @@
+scenario,feature,unit,total,exposed,pct_exposed
+100yr,trails,miles,397.54,60.25,15.15
+100yr,parks,acres,4388.54,1079.88,24.61
+500yr,trails,miles,397.54,81.89,20.6
+500yr,parks,acres,4388.54,1270.92,28.96

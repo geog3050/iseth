@@ -1,0 +1,11 @@
+HAND-CHECKED TEST RESULTS
+Trail percent exposed: expected 30.0000, got 30.0000 -> PASS
+Trail exposed length (miles): expected 0.0186, got 0.0186 -> PASS
+Park percent exposed: expected 12.0000, got 12.0000 -> PASS
+Park exposed area (acres): expected 0.1483, got 0.1483 -> PASS
+Tract A exposed trail (miles): expected 0.0062, got 0.0062 -> PASS
+Tract B exposed trail (miles): expected 0.0124, got 0.0124 -> PASS
+Trail percent exposed with a 10 m flood buffer: expected 50.0000, got 50.0000 -> PASS
+Trail percent exposed, whole-feature rule: expected 100.0000, got 100.0000 -> PASS
+check_exposure_logic accepts a correct result -> PASS
+check_layer raises an error for a missing column -> PASS

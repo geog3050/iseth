@@ -1,0 +1,125 @@
+feat_id,name,total,exposed,pct_exposed
+82,Unnamed park,0.61,0.61,100.0
+78,Tennis/Soccer Field Park,33.52,33.52,100.0
+71,Crandic Park,4.88,4.86,99.55
+16,Riverfront Crossings Park,45.45,44.55,98.03
+47,Terrill Mill Park,10.44,10.22,97.88
+12,Hills Access Area,54.1,52.48,97.0
+88,Iowa River Landing Wetland Park,10.59,10.24,96.65
+45,Ashton House,6.12,5.88,96.03
+59,Randall Park,5.95,5.53,92.81
+77,Unnamed park,1.86,1.69,90.86
+111,Scales Pointe,33.82,30.51,90.22
+85,Central Park,2.77,2.44,88.12
+30,Ned Ashton Park,0.25,0.22,88.07
+22,James Alan McPherson Park,3.52,3.09,87.78
+62,Kiwanis Park,14.1,11.94,84.71
+80,Jim Bartels Tiffin City Park,31.64,25.69,81.19
+46,City Park,107.02,84.17,78.65
+83,Peninsula Park,124.68,95.98,76.98
+24,Scott Park,39.1,28.18,72.07
+96,Creekside Park,13.54,9.73,71.85
+28,Glendale Park,1.78,1.16,65.2
+65,Adelaide Joy Rogers Park,16.3,10.43,63.99
+15,Sturgis Ferry Park,10.35,6.6,63.77
+79,Unnamed park,4.29,2.72,63.4
+39,Hubbard Park,3.16,1.87,59.23
+4,River Junction Access Area,11.75,6.86,58.41
+61,Sutliff Access Area,0.3,0.17,56.6
+57,Solon Recreation and Nature Area,56.68,29.31,51.7
+119,Mid River Public Use Area,26.55,13.25,49.92
+103,Creekside Commons,19.45,9.27,47.65
+52,Calder Park,3.04,1.43,47.05
+63,Willow Creek Park,28.9,12.97,44.86
+54,Unnamed park,20.24,8.99,44.41
+60,Sugar Bottom Park,748.87,331.04,44.21
+48,Waterworks Prairie Park,230.75,100.58,43.59
+122,Sandy Beach Public Use Area,72.61,29.74,40.96
+37,Chauncey Swan Park,0.67,0.23,34.83
+49,Unnamed park,229.78,67.57,29.41
+53,Hickory Hill Park,190.69,55.42,29.06
+73,Altmaier Family Park & Disc Golf Course,29.75,6.54,21.97
+14,Napoleon Park,34.75,7.6,21.88
+13,Terry Trueblood Recreation Area,212.2,44.39,20.92
+26,Court Hill Park,8.38,1.74,20.75
+66,Hunter's Run Park,26.8,4.52,16.85
+89,North Ridge Park,19.8,2.25,11.34
+7,Iowa City Kickers Soccer Park,86.27,8.54,9.89
+90,Dovetail Recreational Area,28.87,1.91,6.6
+120,Camp Io-Dis-E-Ca,85.32,4.82,5.65
+99,F.W. Kent Park,1057.58,37.33,3.53
+86,S. T. Morrison Park,26.01,0.15,0.56
+34,Gibson Square,1.07,0.0,0.09
+17,Highland Park,0.3,0.0,0.0
+27,Cardigan Park,2.53,0.0,0.0
+25,Chadek Green Park,3.75,0.0,0.0
+21,Mercer Park,27.31,0.0,0.0
+23,Windsor Ridge Park,21.37,0.0,0.0
+20,Fairmeadows Park,5.06,0.0,0.0
+11,Unnamed park,0.82,0.0,0.0
+0,Doughtery Park,4.1,0.0,0.0
+1,Lone Tree recreational fields,19.17,0.0,0.0
+58,Legion Park,5.88,0.0,0.0
+56,Unnamed park,0.2,0.0,0.0
+55,Unnamed park,0.13,0.0,0.0
+51,Frauenholtz-Miller Park,2.01,0.0,0.0
+50,Unnamed park,1.71,0.0,0.0
+44,Happy Hollow Park,3.73,0.0,0.0
+31,Oak Grove Park,1.82,0.0,0.0
+29,Pheasant Hill Park,3.65,0.0,0.0
+35,Madison Street Plaza (Maddy Patty),0.02,0.0,0.0
+33,Triangle Park,0.13,0.0,0.0
+36,College Green Park,2.99,0.0,0.0
+38,Black Hawk Mini Park,0.22,0.0,0.0
+40,Seashore Green,0.83,0.0,0.0
+41,Black Spring Circle Park,0.87,0.0,0.0
+42,North Market Square Park,1.93,0.0,0.0
+43,Reno Street Park,1.43,0.0,0.0
+32,Brookland Park,2.95,0.0,0.0
+10,Unnamed park,6.72,0.0,0.0
+9,Wetherby Park,24.56,0.0,0.0
+8,Unnamed park,0.19,0.0,0.0
+6,Scott Church Park,3.82,0.0,0.0
+5,North Park,4.37,0.0,0.0
+2,Railroad Park,0.64,0.0,0.0
+3,Walker Park,2.41,0.0,0.0
+19,Benton Hill Park,3.64,0.0,0.0
+18,Harlocke Hill Park,1.11,0.0,0.0
+75,Corallville Creekside Ballpark,23.43,0.0,0.0
+70,Unnamed park,0.07,0.0,0.0
+68,Tower Court Park,0.46,0.0,0.0
+69,Unnamed park,0.06,0.0,0.0
+64,Walden Green Park,2.1,0.0,0.0
+67,Villa Park,6.94,0.0,0.0
+91,Auburn Hills Park,13.65,0.0,0.0
+87,Kiddie Korral Park,0.99,0.0,0.0
+84,Emma Harvat Square,0.24,0.0,0.0
+81,Mayor Glenn Potter Park,1.64,0.0,0.0
+76,M.A. Ewalt Recreation Area,16.81,0.0,0.0
+72,Camp Cardinal Park,5.99,0.0,0.0
+74,Coralville Creekside Cross,43.6,0.0,0.0
+92,Unnamed park,0.52,0.0,0.0
+98,Lions Park,4.02,0.0,0.0
+100,Centennial Park,40.41,0.0,0.0
+101,Mar Lee Park,1.94,0.0,0.0
+102,Coralville Youth Sports Park,74.35,0.0,0.0
+95,Woodfield Park,1.68,0.0,0.0
+94,Unnamed park,4.09,0.0,0.0
+97,Fox Valley Pond,13.98,0.0,0.0
+93,Deerview Park,3.67,0.0,0.0
+107,Koser Park,2.25,0.0,0.0
+106,Cornerstone Park Nature Area,2.83,0.0,0.0
+105,Beaver Kreek Park,3.77,0.0,0.0
+104,Broadmor Pond,6.78,0.0,0.0
+112,Freedom Park,6.78,0.0,0.0
+108,Old Town Park,0.62,0.0,0.0
+109,Penn Meadows Park,40.0,0.0,0.0
+110,Unnamed park,1.72,0.0,0.0
+115,Liberty Centre Pond,8.1,0.0,0.0
+114,Quail Ridge Park,9.26,0.0,0.0
+113,West Lake,30.6,0.0,0.0
+116,Fox Run Park,1.02,0.0,0.0
+118,Fox Valley Park,6.09,0.0,0.0
+117,Deerfield Park,3.93,0.0,0.0
+121,Unnamed park,0.24,0.0,0.0
+123,City Park,4.55,0.0,0.0

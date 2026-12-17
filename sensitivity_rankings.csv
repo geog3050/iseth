@@ -1,0 +1,5 @@
+buffer_m,top10_parks_in_common_with_baseline,park_rank_spearman_vs_baseline,top3_tracts_in_common_with_baseline
+0,10,1.0,3
+50,9,0.966,3
+100,9,0.92,3
+200,8,0.869,3
